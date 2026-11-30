@@ -11,6 +11,19 @@
 - **播放进度记忆** - 下次继续观看
 - **多种播放速度** - 0.5x ~ 2.0x
 
+## 🚀 快速开始
+
+```bash
+git clone https://github.com/5T52046/cinemaplayer.git
+cd cinemaplayer
+pod install          # 需要 CocoaPods（gem install cocoapods）
+open CinemaPlayer.xcworkspace
+```
+
+- **必须打开 `CinemaPlayer.xcworkspace`**（不是 `.xcodeproj`），否则 Pods 依赖无法链接
+- 在 Xcode 的 *Signing & Capabilities* 里选择你自己的 Team，Bundle Identifier 改成你自己的
+- 最低支持 **iOS 16.0**，编译需要 **Xcode 16+**
+
 ## 🎥 支持的格式
 
 ### 原生支持 (AVKit)
@@ -129,3 +142,7 @@ MIT License
 ---
 
 Made with ❤️ using SwiftUI
+
+## 📄 License
+
+[MIT](LICENSE) © 2026 5T52046
