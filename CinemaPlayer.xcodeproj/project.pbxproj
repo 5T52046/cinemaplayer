@@ -1,0 +1,541 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		156C6B3769C2A59280708E84 /* AVPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6395B3B0278F928B2B68F891 /* AVPlayerService.swift */; };
+		2ECCE32B3C586BA40D856320 /* VideoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B84C66F9FD317C815B7D253 /* VideoListView.swift */; };
+		392E50A9DCB9E2243A9EBB39 /* VideoMetadataExtractor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12C1AC089F550B8B86E1EBB8 /* VideoMetadataExtractor.swift */; };
+		41273C2E2D2FDBC932DD7C0D /* FileImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD1DB311B0C51F4AEE1BF0B /* FileImportView.swift */; };
+		46D74908D60CF0B2164A7C51 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0071C7C26F882A2B9BED412 /* SettingsView.swift */; };
+		5ACFA8516C28DD0404AC182C /* MediaLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D671AA7F88F72A14E87D0F25 /* MediaLoader.swift */; };
+		69A030D68D58A2C50C5A1C4C /* VLCPlayerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F273E1AFE16C5DBBB69CC9F /* VLCPlayerService.swift */; };
+		70D93638574EC292A45FD6F0 /* VideoPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C2A7F5277F7127248B1C528 /* VideoPlayerView.swift */; };
+		74185DDEB4647338ACF48E20 /* VideoPlayerRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C22117C242666CE90EDCEAD /* VideoPlayerRepresentable.swift */; };
+		7865C6462BEC763121BDFBC2 /* PlaybackGestureOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = A585C2188EC9AF0A827C4018 /* PlaybackGestureOverlay.swift */; };
+		79E098001C12C6407CCD7489 /* VideoManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA05A54280DC28B41504C09 /* VideoManager.swift */; };
+		837B60998C71138C8ACCEA91 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D543E4F70B87F307EC1D96 /* ContentView.swift */; };
+		85458365CC316FA39D378D4B /* CinemaPlayerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0D223D0F9CB173B3243C373 /* CinemaPlayerApp.swift */; };
+		8BA00327D1848AD789DE70C7 /* VideoItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6EA9AA9B5BDB58D7EA8C791 /* VideoItem.swift */; };
+		9098D5CE2A5A4EE0CA7DA043 /* VideoFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D8EEFE8FB3769C50AC1BF41 /* VideoFormat.swift */; };
+		9EAE9E4FC5BE91F408A70151 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4EDA2445895A8FFEDD3CE335 /* Assets.xcassets */; };
+		B168922640F03F2F350A0360 /* PlaybackProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DE2F90E521E5F292C142287 /* PlaybackProgressStore.swift */; };
+		BBF1061A6515210598E96988 /* VerticalVideoFeedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB607F5EAFCC54689F85DBFD /* VerticalVideoFeedView.swift */; };
+		BE0B21DD049CE73BF1B11BE7 /* SystemVolume.swift in Sources */ = {isa = PBXBuildFile; fileRef = 990217E0BD53640DFDD8A08E /* SystemVolume.swift */; };
+		D1511C4F716A205AFA2614C0 /* Pods_CinemaPlayer.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1E7660C86B338D9C81D266B5 /* Pods_CinemaPlayer.framework */; };
+		F5BC544CEF40E6AA6F70487D /* NowPlayingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D12759C0A6B6D057370CDFC5 /* NowPlayingService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		12C1AC089F550B8B86E1EBB8 /* VideoMetadataExtractor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoMetadataExtractor.swift; sourceTree = "<group>"; };
+		1C22117C242666CE90EDCEAD /* VideoPlayerRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerRepresentable.swift; sourceTree = "<group>"; };
+		1E7660C86B338D9C81D266B5 /* Pods_CinemaPlayer.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_CinemaPlayer.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		39893FEBDA9F4C9939B0D4DF /* Pods-CinemaPlayer.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CinemaPlayer.release.xcconfig"; path = "Target Support Files/Pods-CinemaPlayer/Pods-CinemaPlayer.release.xcconfig"; sourceTree = "<group>"; };
+		3C2A7F5277F7127248B1C528 /* VideoPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoPlayerView.swift; sourceTree = "<group>"; };
+		3D9967A5A94CC910C8765AB1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4B84C66F9FD317C815B7D253 /* VideoListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoListView.swift; sourceTree = "<group>"; };
+		4D8EEFE8FB3769C50AC1BF41 /* VideoFormat.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoFormat.swift; sourceTree = "<group>"; };
+		4EDA2445895A8FFEDD3CE335 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5DE2F90E521E5F292C142287 /* PlaybackProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackProgressStore.swift; sourceTree = "<group>"; };
+		6395B3B0278F928B2B68F891 /* AVPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPlayerService.swift; sourceTree = "<group>"; };
+		64D543E4F70B87F307EC1D96 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		68D91AD2F6D4A434FAE2746A /* CinemaPlayer-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "CinemaPlayer-Bridging-Header.h"; sourceTree = "<group>"; };
+		7C41F647D78C3B6BAB928973 /* Pods-CinemaPlayer.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-CinemaPlayer.debug.xcconfig"; path = "Target Support Files/Pods-CinemaPlayer/Pods-CinemaPlayer.debug.xcconfig"; sourceTree = "<group>"; };
+		990217E0BD53640DFDD8A08E /* SystemVolume.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemVolume.swift; sourceTree = "<group>"; };
+		9F273E1AFE16C5DBBB69CC9F /* VLCPlayerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VLCPlayerService.swift; sourceTree = "<group>"; };
+		A0071C7C26F882A2B9BED412 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A0D223D0F9CB173B3243C373 /* CinemaPlayerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CinemaPlayerApp.swift; sourceTree = "<group>"; };
+		A14E528EBF2D71FF8301F35F /* CinemaPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CinemaPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A585C2188EC9AF0A827C4018 /* PlaybackGestureOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackGestureOverlay.swift; sourceTree = "<group>"; };
+		BCA05A54280DC28B41504C09 /* VideoManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoManager.swift; sourceTree = "<group>"; };
+		D12759C0A6B6D057370CDFC5 /* NowPlayingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlayingService.swift; sourceTree = "<group>"; };
+		D671AA7F88F72A14E87D0F25 /* MediaLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaLoader.swift; sourceTree = "<group>"; };
+		D6EA9AA9B5BDB58D7EA8C791 /* VideoItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VideoItem.swift; sourceTree = "<group>"; };
+		EB607F5EAFCC54689F85DBFD /* VerticalVideoFeedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VerticalVideoFeedView.swift; sourceTree = "<group>"; };
+		FAD1DB311B0C51F4AEE1BF0B /* FileImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileImportView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		219B486EA1BE45F1A7DB8C4C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D1511C4F716A205AFA2614C0 /* Pods_CinemaPlayer.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		18A376A90812EA0F263D378B = {
+			isa = PBXGroup;
+			children = (
+				B77A37072A403491CCA2099D /* CinemaPlayer */,
+				3FDC747CD5C7C38951AF7EF2 /* Products */,
+				59A731C9761B2F430C4B14D4 /* Pods */,
+				C02A9A751ECDEF1106AC0A02 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		2ADD6DE9D4EBF15F0E7A9FED /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				D12759C0A6B6D057370CDFC5 /* NowPlayingService.swift */,
+				990217E0BD53640DFDD8A08E /* SystemVolume.swift */,
+				D671AA7F88F72A14E87D0F25 /* MediaLoader.swift */,
+				5DE2F90E521E5F292C142287 /* PlaybackProgressStore.swift */,
+				6395B3B0278F928B2B68F891 /* AVPlayerService.swift */,
+				BCA05A54280DC28B41504C09 /* VideoManager.swift */,
+				9F273E1AFE16C5DBBB69CC9F /* VLCPlayerService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		3FDC747CD5C7C38951AF7EF2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A14E528EBF2D71FF8301F35F /* CinemaPlayer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4D825BF360390FB36609F047 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A0D223D0F9CB173B3243C373 /* CinemaPlayerApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		59A731C9761B2F430C4B14D4 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				7C41F647D78C3B6BAB928973 /* Pods-CinemaPlayer.debug.xcconfig */,
+				39893FEBDA9F4C9939B0D4DF /* Pods-CinemaPlayer.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		60F17D48C6295B632987EC78 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				12C1AC089F550B8B86E1EBB8 /* VideoMetadataExtractor.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		A6DD0859EF91792086CCBF15 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A585C2188EC9AF0A827C4018 /* PlaybackGestureOverlay.swift */,
+				1C22117C242666CE90EDCEAD /* VideoPlayerRepresentable.swift */,
+				64D543E4F70B87F307EC1D96 /* ContentView.swift */,
+				FAD1DB311B0C51F4AEE1BF0B /* FileImportView.swift */,
+				A0071C7C26F882A2B9BED412 /* SettingsView.swift */,
+				EB607F5EAFCC54689F85DBFD /* VerticalVideoFeedView.swift */,
+				4B84C66F9FD317C815B7D253 /* VideoListView.swift */,
+				3C2A7F5277F7127248B1C528 /* VideoPlayerView.swift */,
+				ED52A1B27E19E16CA5BAB4B9 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B77A37072A403491CCA2099D /* CinemaPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				68D91AD2F6D4A434FAE2746A /* CinemaPlayer-Bridging-Header.h */,
+				3D9967A5A94CC910C8765AB1 /* Info.plist */,
+				4D825BF360390FB36609F047 /* App */,
+				F9D9ECF6CB58C0AF265F8CB8 /* Models */,
+				D4D9706760EE37AF6DE1320E /* Resources */,
+				2ADD6DE9D4EBF15F0E7A9FED /* Services */,
+				60F17D48C6295B632987EC78 /* Utils */,
+				A6DD0859EF91792086CCBF15 /* Views */,
+			);
+			path = CinemaPlayer;
+			sourceTree = "<group>";
+		};
+		C02A9A751ECDEF1106AC0A02 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1E7660C86B338D9C81D266B5 /* Pods_CinemaPlayer.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D4D9706760EE37AF6DE1320E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4EDA2445895A8FFEDD3CE335 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		ED52A1B27E19E16CA5BAB4B9 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		F9D9ECF6CB58C0AF265F8CB8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4D8EEFE8FB3769C50AC1BF41 /* VideoFormat.swift */,
+				D6EA9AA9B5BDB58D7EA8C791 /* VideoItem.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D0B24EC3C0E711C89E4575D6 /* CinemaPlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FBE50219ADE72E05937FE790 /* Build configuration list for PBXNativeTarget "CinemaPlayer" */;
+			buildPhases = (
+				C81299CB219A489E9701E8A6 /* [CP] Check Pods Manifest.lock */,
+				6F7A0B1EF171CE3D140A04B4 /* SwiftLint */,
+				0960723446A10B7E8461AE00 /* Sources */,
+				AC66D56EA06B0D6B3E766D70 /* Resources */,
+				219B486EA1BE45F1A7DB8C4C /* Frameworks */,
+				9F75C946AA1B34B71D1458B5 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CinemaPlayer;
+			productName = CinemaPlayer;
+			productReference = A14E528EBF2D71FF8301F35F /* CinemaPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		051E62A8DAEF534EBEF96729 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					D0B24EC3C0E711C89E4575D6 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 43EC4FB84A5294F42A381796 /* Build configuration list for PBXProject "CinemaPlayer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 18A376A90812EA0F263D378B;
+			productRefGroup = 3FDC747CD5C7C38951AF7EF2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0B24EC3C0E711C89E4575D6 /* CinemaPlayer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC66D56EA06B0D6B3E766D70 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EAE9E4FC5BE91F408A70151 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		6F7A0B1EF171CE3D140A04B4 /* SwiftLint */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftLint;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "if which swiftlint >/dev/null; then\n  swiftlint\nfi\n";
+		};
+		9F75C946AA1B34B71D1458B5 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-CinemaPlayer/Pods-CinemaPlayer-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-CinemaPlayer/Pods-CinemaPlayer-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-CinemaPlayer/Pods-CinemaPlayer-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C81299CB219A489E9701E8A6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-CinemaPlayer-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0960723446A10B7E8461AE00 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F5BC544CEF40E6AA6F70487D /* NowPlayingService.swift in Sources */,
+				7865C6462BEC763121BDFBC2 /* PlaybackGestureOverlay.swift in Sources */,
+				BE0B21DD049CE73BF1B11BE7 /* SystemVolume.swift in Sources */,
+				74185DDEB4647338ACF48E20 /* VideoPlayerRepresentable.swift in Sources */,
+				B168922640F03F2F350A0360 /* PlaybackProgressStore.swift in Sources */,
+				5ACFA8516C28DD0404AC182C /* MediaLoader.swift in Sources */,
+				156C6B3769C2A59280708E84 /* AVPlayerService.swift in Sources */,
+				85458365CC316FA39D378D4B /* CinemaPlayerApp.swift in Sources */,
+				837B60998C71138C8ACCEA91 /* ContentView.swift in Sources */,
+				41273C2E2D2FDBC932DD7C0D /* FileImportView.swift in Sources */,
+				46D74908D60CF0B2164A7C51 /* SettingsView.swift in Sources */,
+				69A030D68D58A2C50C5A1C4C /* VLCPlayerService.swift in Sources */,
+				BBF1061A6515210598E96988 /* VerticalVideoFeedView.swift in Sources */,
+				9098D5CE2A5A4EE0CA7DA043 /* VideoFormat.swift in Sources */,
+				8BA00327D1848AD789DE70C7 /* VideoItem.swift in Sources */,
+				2ECCE32B3C586BA40D856320 /* VideoListView.swift in Sources */,
+				79E098001C12C6407CCD7489 /* VideoManager.swift in Sources */,
+				392E50A9DCB9E2243A9EBB39 /* VideoMetadataExtractor.swift in Sources */,
+				70D93638574EC292A45FD6F0 /* VideoPlayerView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		51C6E413D52D48979EFEB05E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = CinemaPlayer;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		66D0CFC6E19A65277B8D7908 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7C41F647D78C3B6BAB928973 /* Pods-CinemaPlayer.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = CinemaPlayer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edy.cinemaplayer;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "CinemaPlayer/CinemaPlayer-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D07DABFE432360710207EC50 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 39893FEBDA9F4C9939B0D4DF /* Pods-CinemaPlayer.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = CinemaPlayer/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.edy.cinemaplayer;
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = "CinemaPlayer/CinemaPlayer-Bridging-Header.h";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F21C9371AE25296CA41A3FA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = CinemaPlayer;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43EC4FB84A5294F42A381796 /* Build configuration list for PBXProject "CinemaPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				51C6E413D52D48979EFEB05E /* Debug */,
+				F21C9371AE25296CA41A3FA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FBE50219ADE72E05937FE790 /* Build configuration list for PBXNativeTarget "CinemaPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				66D0CFC6E19A65277B8D7908 /* Debug */,
+				D07DABFE432360710207EC50 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 051E62A8DAEF534EBEF96729 /* Project object */;
+}
