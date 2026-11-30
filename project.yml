@@ -1,0 +1,63 @@
+# 注意：本文件仅用于参考/重建工程，实际开发使用已经 pod install 过的
+# CinemaPlayer.xcodeproj + CinemaPlayer.xcworkspace。
+#
+# 不要直接运行 xcodegen —— 它会重新生成 project.pbxproj，
+# 覆盖掉 CocoaPods 写入的 Pods 引用，导致 MobileVLCKit 链接失败。
+# 如果确实需要用 xcodegen 重建，生成后必须再执行 `pod install`。
+
+name: CinemaPlayer
+options:
+  bundleIdPrefix: com.cinema.player
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+  generateEmptyDirectories: true
+  defaultConfig: Release
+
+settings:
+  base:
+    PRODUCT_NAME: CinemaPlayer
+    SWIFT_VERSION: "5.9"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_USER_SCRIPT_SANDBOXING: false
+
+configs:
+  Debug:
+    SWIFT_OPTIMIZATION_LEVEL: -Onone
+  Release:
+    SWIFT_OPTIMIZATION_LEVEL: -O
+
+targets:
+  CinemaPlayer:
+    type: application
+    platform: iOS
+    sources:
+      - CinemaPlayer
+    settings:
+      base:
+        INFOPLIST_FILE: CinemaPlayer/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.edy.cinemaplayer
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: MNBTYXH8KH
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        LD_RUNPATH_SEARCH_PATHS: ["$(inherited)", "@executable_path/Frameworks"]
+        SWIFT_OBJC_BRIDGING_HEADER: CinemaPlayer/CinemaPlayer-Bridging-Header.h
+    preBuildScripts:
+      - name: SwiftLint
+        script: |
+          if which swiftlint >/dev/null; then
+            swiftlint
+          fi
+        shell: /bin/sh
+
+schemes:
+  CinemaPlayer:
+    build:
+      targets:
+        CinemaPlayer: all
+    run:
+      config: Debug
+    archive:
+      config: Release
